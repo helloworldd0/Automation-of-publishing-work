@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Отправка работы</title>
+    <link rel="stylesheet" href="/css/work-upload.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Автоматизация издательской работы</div>
+        <nav>
+            <a href="main.html" class="btn">Каталог</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Отправить работу</h1>
+        <form id="uploadForm">
+            <label for="workTitle">Название:</label>
+            <input type="text" id="workTitle" required>
+
+            <label for="workDescription">Описание:</label>
+            <textarea id="workDescription" rows="4" required></textarea>
+
+            <label for="workFile">Файл работы:</label>
+            <input type="file" id="workFile" accept=".txt,.docx,.pdf" required>
+            <button type="submit">Отправить</button>
+        </form>
+    </main>
+
+    <script src="../js/work-upload.js"></script>
+</body>
+
+</html>

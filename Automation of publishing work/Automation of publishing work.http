@@ -1,0 +1,6 @@
+@Automation_of_publishing_work_HostAddress = http://localhost:5019
+
+GET {{Automation_of_publishing_work_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

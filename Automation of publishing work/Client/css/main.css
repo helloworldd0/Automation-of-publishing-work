@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f9;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4CAF50;
+    padding: 15px 30px;
+    color: white;
+}
+
+header .logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+header nav a,
+header nav button {
+    margin-left: 15px;
+    padding: 8px 15px;
+    background: white;
+    color: #4CAF50;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+header nav a:hover,
+header nav button:hover {
+    background: #e8f5e9;
+}
+
+main {
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.search-bar {
+    width: 90%;
+    padding: 12px 15px;
+    margin: 15px auto 25px auto;
+    display: block;
+    font-size: 16px;
+    border: 2px solid #4CAF50;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.search-bar:focus {
+    border-color: #45a049;
+    box-shadow: 0 0 6px rgba(76, 175, 80, 0.4);
+}
+
+.catalog {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 20px;
+}
+
+.book-card {
+    width: 95%;
+    background: #ffffff;
+    padding: 20px 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    transition: 0.2s ease;
+}
+
+.book-card:hover {
+    transform: scale(1.01);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.book-title {
+    margin: 0;
+    font-size: 26px;
+    color: #333;
+}
+
+.book-author {
+    margin: 8px 0;
+    font-size: 18px;
+    color: #555;
+}
+
+.book-description {
+    margin: 12px 0;
+    font-size: 16px;
+    color: #444;
+    line-height: 1.4;
+}
+
+.book-meta {
+    margin-top: 15px;
+    display: flex;
+    gap: 30px;
+    font-size: 17px;
+    color: #222;
+}
+
+.book-card button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #4CAF50;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.book-card button:hover {
+    background: #45a049;
+}
+
+.delete-btn {
+    background: #e53935 !important;
+}
+
+.delete-btn:hover {
+    background: #c62828 !important;
+}

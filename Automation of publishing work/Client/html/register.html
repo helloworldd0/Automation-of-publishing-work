@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="/css/register.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Регистрация</h1>
+        <form id="registerForm">
+            <label>Имя:</label>
+            <input type="text" id="firstName" placeholder="имя" required>
+            <label>Фамилия:</label>
+            <input type="text" id="lastName" placeholder="фамилия" required>
+
+            <label>Отчество:</label>
+            <input type="text" id="patronymic" placeholder="отчество">
+
+            <label>Логин:</label>
+            <input type="text" id="login" placeholder="логин" required>
+
+            <label>Пароль:</label>
+            <input type="password" id="password" placeholder="пароль" required>
+
+            <label>Роль:</label>
+            <select id="role" required>
+                        <option value="Client">Покупатель</option>
+                        <option value="Author">Автор</option>
+                    </select>
+            <button type="submit">Создать аккаунт</button>
+        </form>
+
+        <p class="login-link">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+    </div>
+    <script src="/js/register.js"></script>
+</body>
+
+</html>

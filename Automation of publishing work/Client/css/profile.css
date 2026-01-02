@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f9;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4CAF50;
+    padding: 15px 30px;
+    color: white;
+}
+
+header .logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+header nav a,
+header nav button {
+    margin-left: 15px;
+    padding: 8px 15px;
+    background: white;
+    color: #4CAF50;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+header nav a:hover,
+header nav button:hover {
+    background: #e8f5e9;
+}
+
+main {
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+#profileContent {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#logoutButton {
+    display: block;
+    /* превращаем кнопку в блочный элемент */
+    margin: 30px auto;
+    /* автоматические отступы слева/справа → центрирование */
+    padding: 10px 20px;
+    background: #f44336;
+    /* красный цвет для акцента */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+#logoutBtn:hover {
+    background: #d32f2f;
+    /* чуть темнее при наведении */
+}
+
+.order-card {
+    background: #e8f5e9;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: 0.2s ease;
+}
+
+.works-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.works-table th {
+    background: #4CAF50;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.works-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.works-table tr:hover {
+    background: #f5f5f5;
+}
